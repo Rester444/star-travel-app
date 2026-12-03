@@ -1,0 +1,20 @@
+{
+  "name": "สรุปเที่ยววิ่ง - บริษัท สตาร์ทราเวล จำกัด",
+  "short_name": "สตาร์ทราเวล",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "https://cdn.phototourl.com/anon/2026-12-03-bfe62a98-c97b-4e90-97e4-226754b718ad.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn.phototourl.com/anon/2026-12-03-bfe62a98-c97b-4e90-97e4-226754b718ad.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
